@@ -17,8 +17,14 @@ Welcome to the CareerTalk wiki!
 * hiring (Full time & Intern)
 * majors
 * degrees
-* visa support
-* favorite
+* visa support 
+* favorite 
+* filtering option?
+
+## Company Detail
+* logo
+* name
+* open positions (link to careers page)
 
 ## Profile
 * favorite
